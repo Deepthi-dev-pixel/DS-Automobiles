@@ -1,0 +1,141 @@
+/* gloabal resetting */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin:0;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bolder;
+    background: url("./images/Car1.jpg") no-repeat center center fixed;
+    background-size: cover;
+
+}
+
+
+.Signup {
+    background-color: white;
+    padding: 30px 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+    border-radius: 15px;
+    width: 350px;
+    text-align: center;
+    background-image: linear-gradient(to right,#01617C, #7F657C,#01617C);
+    
+    /*background-image: linear-gradient(to right,#131313ae, white, #131313ae);*/
+    
+    
+}
+
+.title {
+    font-size: 24px;
+    font-weight: 500;
+    color: black;
+    margin-bottom: 25px;
+}
+
+.signup-form .form-field{
+    margin-bottom: 15px;
+}
+
+.signup-form label {
+    display: block;
+    font-size: 14px;
+    color: black;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+.signup-form input[type="text"],
+.signup-form input[type="password"],
+.signup-form input[type="email"],
+.signup-form input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    border:1ps solid gainsboro;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+
+}
+
+.signup-form input::placeholder{
+    color:lightslategray;
+}
+
+.gender {
+    font-size: 14px;
+    text-align: center;
+    margin: 15px 0;
+}
+
+
+
+.gender-labels {
+  display: flex;
+  justify-content: center;
+  gap: 40px; 
+  margin-bottom: 5px;
+}
+
+.gender-options {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+}
+
+
+
+#button{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.signupbutton{
+    background-color: blue;
+    color: white;
+}
+
+.signupbutton:hover {
+    background-color:lightseagreen ;
+}
+
+.cancelbutton{
+    background-color: blue;
+    color: white;
+}
+
+.cancelbutton:hover{
+    background-color: lightseagreen;
+}
+
+.login {
+    margin-top: 25px;
+    font-size: 14px;
+    color: darkblue;
+    cursor: pointer;
+   
+}
+
+.link {
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.link a {
+    text-decoration: none;
+    color: blue;
+}
+
+.link a:hover {
+    text-decoration: underline;
+    color: purple;
+}
